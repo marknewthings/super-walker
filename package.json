@@ -1,6 +1,6 @@
 {
   "name": "super-walker",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "超级漫步 (super-walker) - 虎鲸笔记插件，通过标签标注查询块，随机/乱序漫步访问查询结果",
   "type": "module",
   "scripts": {
