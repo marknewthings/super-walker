@@ -1,0 +1,22 @@
+{
+  "name": "super-walker",
+  "version": "1.0.0",
+  "description": "超级漫步 (super-walker) - 虎鲸笔记插件，通过标签标注查询块，随机/乱序漫步访问查询结果",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "valtio": "^1.13.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react-swc": "^3.11.0",
+    "rollup-plugin-external-globals": "^0.9.2",
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0"
+  }
+}
